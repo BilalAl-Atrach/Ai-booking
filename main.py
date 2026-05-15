@@ -24,8 +24,8 @@ app.include_router(auth_router)
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[
-        "http://localhost:3000",
-        "http://127.0.0.1:3000"
+        "https://booking-frontend-bilaldev3.vercel.app",
+        "https://booking-frontend-zeta-three.vercel.app",
     ],
     allow_credentials=True,
     allow_methods=["*"],
