@@ -24,7 +24,7 @@ app.include_router(auth_router)
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[
-        "https://booking-frontend-bilaldev3.vercel.app",
+        "https://booking-frontend-zeta-three.vercel.app",
         "https://booking-frontend-zeta-three.vercel.app",
     ],
     allow_credentials=True,
